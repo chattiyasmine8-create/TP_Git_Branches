@@ -1,1 +1,1 @@
-ligne modifiée par B .
+Ligne modifiée par A et B.
